@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: rgb(98, 154, 207);
+    font-size: 80px;
+}
+
+footer{
+    background-color: rgb(98, 154, 207);
+}
+
+.fonte{
+    font-size: 20px;
+    font-family: Titillium Web;
+    display: flex;
+    align-items: flex-start;
+    gap: 400px;
+    padding: 20px;
+    padding-left: 130px;
+}
+
+.fonte1{
+    font-size: 60px;
+    font-family: Titillium Web;
+}
+
+.botao-link{
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgb(98, 154, 207);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: Titillium Web;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.botao-link:hover{
+  background-color:  rgb(77, 123, 165);
+}
